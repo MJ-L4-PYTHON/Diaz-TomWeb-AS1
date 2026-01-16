@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WCC</title>
+  <link rel="stylesheet" href="weightchart.css">
+</head>
+<body>
+  <header>
+  <div class="header-inner">
+    <h1><div class="logo">BakeMate</div></h1>
+
+    <nav>
+      <ul>
+        <li><a href="explore.html">Explore Recipes</a></li>
+        <li><a href="IS.html">Recipe Finder</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saverep.html">Saved Recipes</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Tools</a>
+          <ul class="dropdown-content">
+            <li><a href="converter.html">Measurement Converter</a></li>
+            <li><a href="scaler.html">Ingredient Scaling Tool</a></li>
+            <li><a href="substitutes.html">Ingredient Substitute Finder</a></li>
+            <li><a href="weightchart.html">Weight Conversion Chart</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="login-bar">
+      <span id="login-status">Guest</span>
+      <input type="text" id="login-username" placeholder="Enter username">
+      <button type="button" id="login-btn">Login</button>
+      <button type="button" id="logout-btn" class="hidden">Logout</button>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <div class="tool-card">
+  <h2>Weight Conversion Chart</h2>
+  <p class="tool-intro">
+    Quick reference for common baking ingredients. Values are based on standard cup/volume weights and are approximate.
+  </p>
+
+  <div class="chart-wrapper">
+
+    <h3 class="chart-category">Flours</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>“00” pizza flour</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>116 g</td>
+        </tr>
+        <tr>
+          <td>All-purpose baking mix</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>All-purpose flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Artisan bread flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Bread flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Amaranth flour</td>
+          <td>1 cup</td>
+          <td>3 5/8 oz</td>
+          <td>103 g</td>
+        </tr>
+        <tr>
+          <td>Barley flour</td>
+          <td>1 cup</td>
+          <td>3 oz</td>
+          <td>85 g</td>
+        </tr>
+        <tr>
+          <td>Brown rice flour</td>
+          <td>1 cup</td>
+          <td>4 1/2 oz</td>
+          <td>128 g</td>
+        </tr>
+        <tr>
+          <td>Buckwheat flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Durum flour</td>
+          <td>1 cup</td>
+          <td>4 3/8 oz</td>
+          <td>124 g</td>
+        </tr>
+        <tr>
+          <td>French style flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Golden wheat flour</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>High gluten flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Irish style flour</td>
+          <td>1 cup</td>
+          <td>3 7/8 oz</td>
+          <td>110 g</td>
+        </tr>
+        <tr>
+          <td>Italian style flour</td>
+          <td>1 cup</td>
+          <td>3 3/4 oz</td>
+          <td>106 g</td>
+        </tr>
+        <tr>
+          <td>Medium rye flour</td>
+          <td>1 cup</td>
+          <td>3 3/4 oz</td>
+          <td>106 g</td>
+        </tr>
+        <tr>
+          <td>Oat flour</td>
+          <td>1 cup</td>
+          <td>3 1/4 oz</td>
+          <td>92 g</td>
+        </tr>
+        <tr>
+          <td>Pastry flour</td>
+          <td>1 cup</td>
+          <td>3 3/4 oz</td>
+          <td>106 g</td>
+        </tr>
+        <tr>
+          <td>Pumpernickel flour</td>
+          <td>1 cup</td>
+          <td>3 3/4 oz</td>
+          <td>106 g</td>
+        </tr>
+        <tr>
+          <td>Rice flour (white)</td>
+          <td>1 cup</td>
+          <td>5 oz</td>
+          <td>142 g</td>
+        </tr>
+        <tr>
+          <td>Self rising flour</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Semolina flour</td>
+          <td>1 cup</td>
+          <td>5 3/4 oz</td>
+          <td>163 g</td>
+        </tr>
+        <tr>
+          <td>Sorghum flour</td>
+          <td>1 cup</td>
+          <td>4 7/8 oz</td>
+          <td>138 g</td>
+        </tr>
+        <tr>
+          <td>Spelt flour</td>
+          <td>1 cup</td>
+          <td>3 1/2 oz</td>
+          <td>99 g</td>
+        </tr>
+        <tr>
+          <td>Teff flour</td>
+          <td>1 cup</td>
+          <td>4 3/4 oz</td>
+          <td>135 g</td>
+        </tr>
+        <tr>
+          <td>Unbleached cake flour</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Whole wheat flour</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Sugars & Sweeteners</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Agave syrup</td>
+          <td>1/4 cup</td>
+          <td>3 oz</td>
+          <td>84 g</td>
+        </tr>
+        <tr>
+          <td>Baker's special sugar (superfine)</td>
+          <td>1 cup</td>
+          <td>6 3/4 oz</td>
+          <td>190 g</td>
+        </tr>
+        <tr>
+          <td>Baking sugar alternative</td>
+          <td>1 cup</td>
+          <td>6 oz</td>
+          <td>170 g</td>
+        </tr>
+        <tr>
+          <td>Brown sugar (packed)</td>
+          <td>1 cup</td>
+          <td>7 1/2 oz</td>
+          <td>213 g</td>
+        </tr>
+        <tr>
+          <td>Confectioners' sugar (unsifted)</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Demerara sugar</td>
+          <td>1 cup</td>
+          <td>7 3/4 oz</td>
+          <td>220 g</td>
+        </tr>
+        <tr>
+          <td>Granulated sugar</td>
+          <td>1 cup</td>
+          <td>7 oz</td>
+          <td>198 g</td>
+        </tr>
+        <tr>
+          <td>Maple sugar</td>
+          <td>1/2 cup</td>
+          <td>2 3/4 oz</td>
+          <td>78 g</td>
+        </tr>
+        <tr>
+          <td>Sparkling sugar</td>
+          <td>1/4 cup</td>
+          <td>2 oz</td>
+          <td>57 g</td>
+        </tr>
+        <tr>
+          <td>Swedish pearl sugar</td>
+          <td>1/4 cup</td>
+          <td>1 3/4 oz</td>
+          <td>49 g</td>
+        </tr>
+        <tr>
+          <td>Turbinado sugar (raw)</td>
+          <td>1 cup</td>
+          <td>6 3/8 oz</td>
+          <td>180 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Nuts, Seeds & Nut Flours</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Almond butter</td>
+          <td>1/4 cup</td>
+          <td>2 1/3 oz</td>
+          <td>68 g</td>
+        </tr>
+        <tr>
+          <td>Almond flour</td>
+          <td>1 cup</td>
+          <td>3 3/8 oz</td>
+          <td>96 g</td>
+        </tr>
+        <tr>
+          <td>Almond meal</td>
+          <td>1 cup</td>
+          <td>3 oz</td>
+          <td>84 g</td>
+        </tr>
+        <tr>
+          <td>Almond paste (packed)</td>
+          <td>1 cup</td>
+          <td>9 1/8 oz</td>
+          <td>259 g</td>
+        </tr>
+        <tr>
+          <td>Almonds, sliced</td>
+          <td>1/2 cup</td>
+          <td>1 1/2 oz</td>
+          <td>43 g</td>
+        </tr>
+        <tr>
+          <td>Almonds, slivered</td>
+          <td>1/2 cup</td>
+          <td>2 oz</td>
+          <td>57 g</td>
+        </tr>
+        <tr>
+          <td>Almonds, whole (unblanched)</td>
+          <td>1 cup</td>
+          <td>5 oz</td>
+          <td>142 g</td>
+        </tr>
+        <tr>
+          <td>Cacao nibs</td>
+          <td>1 cup</td>
+          <td>4 1/4 oz</td>
+          <td>120 g</td>
+        </tr>
+        <tr>
+          <td>Cashews, chopped</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Cashews, whole</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Hazelnut flour</td>
+          <td>1 cup</td>
+          <td>3 1/8 oz</td>
+          <td>89 g</td>
+        </tr>
+        <tr>
+          <td>Hazelnuts, whole</td>
+          <td>1 cup</td>
+          <td>5 oz</td>
+          <td>142 g</td>
+        </tr>
+        <tr>
+          <td>Macadamia nuts (whole)</td>
+          <td>1 cup</td>
+          <td>5 1/4 oz</td>
+          <td>149 g</td>
+        </tr>
+        <tr>
+          <td>Peanut butter</td>
+          <td>1/2 cup</td>
+          <td>4 3/4 oz</td>
+          <td>135 g</td>
+        </tr>
+        <tr>
+          <td>Pecans, whole</td>
+          <td>1 cup</td>
+          <td>3 3/4 oz</td>
+          <td>105 g</td>
+        </tr>
+        <tr>
+          <td>Pistachio nuts (shelled)</td>
+          <td>1/2 cup</td>
+          <td>2 1/8 oz</td>
+          <td>60 g</td>
+        </tr>
+        <tr>
+          <td>Pumpkin seeds</td>
+          <td>1/4 cup</td>
+          <td>1 3/8 oz</td>
+          <td>40 g</td>
+        </tr>
+        <tr>
+          <td>Sunflower seeds</td>
+          <td>1/4 cup</td>
+          <td>1 1/4 oz</td>
+          <td>35 g</td>
+        </tr>
+        <tr>
+          <td>Walnuts, chopped</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Fats & Oils</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Butter</td>
+          <td>1/2 cup (8 tbsp)</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Ghee</td>
+          <td>1/4 cup</td>
+          <td>1 1/2 oz</td>
+          <td>44 g</td>
+        </tr>
+        <tr>
+          <td>Lard</td>
+          <td>1/2 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Mayonnaise</td>
+          <td>1/2 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Olive oil</td>
+          <td>1/4 cup</td>
+          <td>1 3/4 oz</td>
+          <td>50 g</td>
+        </tr>
+        <tr>
+          <td>Vegetable oil</td>
+          <td>1 cup</td>
+          <td>7 oz</td>
+          <td>198 g</td>
+        </tr>
+        <tr>
+          <td>Vegetable shortening</td>
+          <td>1/4 cup</td>
+          <td>1 5/8 oz</td>
+          <td>46 g</td>
+        </tr>
+        <tr>
+          <td>Coconut oil</td>
+          <td>1/2 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Dairy & Creams</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Buttermilk</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Cottage cheese</td>
+          <td>1/2 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Cream (heavy/light/half &amp; half)</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Cream cheese</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Mascarpone cheese</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Ricotta cheese</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Sour cream</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Yogurt</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Fruits & Vegetables</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Apples, peeled &amp; sliced</td>
+          <td>1 cup</td>
+          <td>4 oz</td>
+          <td>113 g</td>
+        </tr>
+        <tr>
+          <td>Applesauce</td>
+          <td>1 cup</td>
+          <td>9 oz</td>
+          <td>255 g</td>
+        </tr>
+        <tr>
+          <td>Bananas (mashed)</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Blueberries (fresh/frozen)</td>
+          <td>1 cup</td>
+          <td>5-6 oz</td>
+          <td>140-170 g</td>
+        </tr>
+        <tr>
+          <td>Carrots (grated)</td>
+          <td>1 cup</td>
+          <td>3 1/2 oz</td>
+          <td>99 g</td>
+        </tr>
+        <tr>
+          <td>Strawberries (sliced)</td>
+          <td>1 cup</td>
+          <td>5 7/8 oz</td>
+          <td>167 g</td>
+        </tr>
+        <tr>
+          <td>Zucchini (shredded)</td>
+          <td>1 cup</td>
+          <td>4 1/4-5 1/4 oz</td>
+          <td>121-150 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="chart-category">Other Baking Ingredients</h3>
+    <table class="weight-chart">
+      <thead>
+        <tr>
+          <th>Ingredient</th>
+          <th>Volume</th>
+          <th>Ounces</th>
+          <th>Grams</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Baking powder</td>
+          <td>1 tsp</td>
+          <td>1/8 oz</td>
+          <td>4 g</td>
+        </tr>
+        <tr>
+          <td>Baking soda</td>
+          <td>1/2 tsp</td>
+          <td>1/10 oz</td>
+          <td>3 g</td>
+        </tr>
+        <tr>
+          <td>Cocoa powder (unsweetened)</td>
+          <td>1/2 cup</td>
+          <td>1 1/2 oz</td>
+          <td>42 g</td>
+        </tr>
+        <tr>
+          <td>Cornstarch</td>
+          <td>1/4 cup</td>
+          <td>1 oz</td>
+          <td>28 g</td>
+        </tr>
+        <tr>
+          <td>Corn syrup</td>
+          <td>1 cup</td>
+          <td>11 oz</td>
+          <td>312 g</td>
+        </tr>
+        <tr>
+          <td>Honey</td>
+          <td>1 tbsp</td>
+          <td>3/4 oz</td>
+          <td>21 g</td>
+        </tr>
+        <tr>
+          <td>Molasses</td>
+          <td>1/4 cup</td>
+          <td>3 oz</td>
+          <td>85 g</td>
+        </tr>
+        <tr>
+          <td>Water</td>
+          <td>1 cup</td>
+          <td>8 oz</td>
+          <td>227 g</td>
+        </tr>
+        <tr>
+          <td>Instant yeast</td>
+          <td>2 1/4 tsp</td>
+          <td>1/4 oz</td>
+          <td>7 g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    </div>
+        <p class="tool-note">
+            Based on the King Arthur Baking ingredient weight chart; use this as an approximate guide when converting and scaling recipes.
+        </p>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakemate</title>
+  <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+  <header>
+  <div class="header-inner">
+    <h1><div class="logo">BakeMate</div></h1>
+
+    <nav>
+      <ul>
+        <li><a href="explore.html">Explore Recipes</a></li>
+        <li><a href="IS.html">Recipe Finder</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saverep.html">Saved Recipes</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Tools</a>
+          <ul class="dropdown-content">
+            <li><a href="converter.html">Measurement Converter</a></li>
+            <li><a href="scaler.html">Ingredient Scaling Tool</a></li>
+            <li><a href="substitutes.html">Ingredient Substitute Finder</a></li>
+            <li><a href="weightchart.html">Weight Conversion Chart</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="login-bar">
+      <span id="login-status">Guest</span>
+      <input type="text" id="login-username" placeholder="Enter username">
+      <button type="button" id="login-btn">Login</button>
+      <button type="button" id="logout-btn" class="hidden">Logout</button>
+    </div>
+  </div>
+</header>
+
+        <main>
+            <div class="main-card">
+            <h2>Measurement Converter</h2>
+            <form class="converter-form" id="converter-form" onsubmit="return false;">
+                <input type="number" min="0" placeholder="Amount" required id="amount-input">
+                <select id="from-unit">
+                    <option value="cups">Cups</option>
+                    <option value="grams">Grams</option>
+                    <option value="ounces">Ounces</option>
+                </select>
+                <span>to</span>
+                <select id="to-unit">
+                    <option value="grams">Grams</option>
+                    <option value="cups">Cups</option>
+                    <option value="ounces">Ounces</option>
+                </select>
+                <button type="submit">Convert</button>
+                </form>
+
+                <div class="converter-result" id="converter-result">
+                Result will appear here
+                </div>
+            </div>
+        </main>
+
+        <script src="converter.js"></script>
+        <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakemate</title>
+  <link rel="stylesheet" href="substitutes.css">
+</head>
+<body>
+  <header>
+  <div class="header-inner">
+    <h1><div class="logo">BakeMate</div></h1>
+
+    <nav>
+      <ul>
+        <li><a href="explore.html">Explore Recipes</a></li>
+        <li><a href="IS.html">Recipe Finder</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saverep.html">Saved Recipes</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Tools</a>
+          <ul class="dropdown-content">
+            <li><a href="converter.html">Measurement Converter</a></li>
+            <li><a href="scaler.html">Ingredient Scaling Tool</a></li>
+            <li><a href="substitutes.html">Ingredient Substitute Finder</a></li>
+            <li><a href="weightchart.html">Weight Conversion Chart</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="login-bar">
+      <span id="login-status">Guest</span>
+      <input type="text" id="login-username" placeholder="Enter username">
+      <button type="button" id="login-btn">Login</button>
+      <button type="button" id="logout-btn" class="hidden">Logout</button>
+    </div>
+  </div>
+</header>
+
+        <main>
+            <div class="main-card">
+                <h2>Ingredient Substitute Finder</h2>
+                    <form class="substitute-form" id="substitute-form" onsubmit="return false;">
+                        <select id="ingredient-select" required>
+                            <option value="">Select an ingredient…</option>
+
+                            
+                            <option value="butter">Butter</option>
+                            <option value="oil">Vegetable oil</option>
+                            <option value="olive_oil">Olive oil</option>
+                            <option value="margarine">Margarine</option>
+                            <option value="shortening">Shortening</option>
+                            <option value="coconut_oil">Coconut oil</option>
+
+                            
+                            <option value="milk">Milk</option>
+                            <option value="buttermilk">Buttermilk</option>
+                            <option value="heavy_cream">Heavy cream</option>
+                            <option value="sour_cream">Sour cream</option>
+                            <option value="yogurt">Plain yogurt</option>
+                            <option value="cream_cheese">Cream cheese</option>
+                            <option value="evaporated_milk">Evaporated milk</option>
+                            <option value="condensed_milk">Sweetened condensed milk</option>
+                            <option value="half_half">Half‑and‑half</option>
+                            <option value="non_dairy_milk">Non‑dairy milk (soy/almond/oat)</option>
+
+                           
+                            <option value="egg">Eggs</option>
+                            <option value="egg_white">Egg whites</option>
+
+                        
+                            <option value="all_purpose_flour">All‑purpose flour</option>
+                            <option value="self_rising_flour">Self‑rising flour</option>
+                            <option value="cake_flour">Cake flour</option>
+                            <option value="bread_flour">Bread flour</option>
+                            <option value="cornstarch">Cornstarch</option>
+                            <option value="cocoa_powder">Cocoa powder</option>
+                            <option value="baking_powder">Baking powder</option>
+                            <option value="baking_soda">Baking soda</option>
+
+                            
+                            <option value="granulated_sugar">White sugar</option>
+                            <option value="brown_sugar">Brown sugar</option>
+                            <option value="powdered_sugar">Powdered/icing sugar</option>
+                            <option value="honey">Honey</option>
+                            <option value="maple_syrup">Maple syrup</option>
+
+                            
+                            <option value="vanilla">Vanilla extract</option>
+                            <option value="chocolate_chips">Chocolate chips</option>
+                            <option value="buttermilk_powder">Buttermilk powder</option>
+                            <option value="yeast">Yeast</option>
+                        </select>
+                        <button type="submit">Find Substitute</button>
+                    </form>
+
+                        <div class="substitute-result" id="substitute-result">
+                        Substitute options for recipe ingredients will show here!
+                        </div>
+            </div>
+        </main>
+
+        <script src="substitutes.js"></script>
+        <script src="auth.js"></script>
+</body>
+</html>

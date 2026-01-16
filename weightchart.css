@@ -1,0 +1,279 @@
+@font-face {
+  font-family: 'BakeMateLogo';
+  src: url('./media/Baker.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'BakeMateBody';
+  src: url('./media/BFB.ttf') format('truetype');
+}
+
+
+html {
+  scrollbar-color: #f28888 transparent; 
+  scrollbar-width: thin;
+}
+
+html::-webkit-scrollbar {
+  width: 8px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+  background-color: #f28888;
+  border-radius: 4px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background-color: #d65b5b;
+}
+
+
+body {
+    font-family: 'BakeMateBody';
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    background-image: url(./media/BG.jpeg);
+    background-repeat: repeat;
+    background-size: 500px;
+}
+
+.logo {
+  font-family: 'BakeMateLogo';
+}
+
+header {
+  background-color: #f28888;
+  color: white;
+  padding: 10px 20px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;       
+  justify-content: space-between;
+}
+
+
+.login-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+#login-status {
+  margin-right: 4px;
+}
+
+#login-username {
+  padding: 3px 6px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  font-size: 0.85rem;
+}
+
+#login-btn,
+#logout-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: none;
+  background: #f7a0a0;
+  color: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+#login-btn:hover,
+#logout-btn:hover {
+  background: #d65b5b;
+}
+
+.hidden {
+  display: none;
+}
+
+nav ul {
+  list-style-type: none; 
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: rgb(236, 37, 80);
+}
+
+/* Dropdown */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  position: relative;
+  margin: 0 15px;
+}
+
+nav .dropdown .dropbtn {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+
+nav .dropdown:hover > .dropbtn,
+nav .dropdown:focus-within > .dropbtn {
+  color: #e56e6e;
+  transition: color 0.25s;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 36px;
+  right: 0;
+  background: #fff1f3;
+  min-width: 190px;
+  border-radius: 17px;
+  box-shadow: 0 8px 26px rgba(240,112,112,0.15);
+  z-index: 100;
+  padding: 13px 0;
+  animation: dropdownIn 0.22s ease;
+}
+
+@keyframes dropdownIn {
+  0% { opacity: 0; transform: translateY(-10px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+.dropdown-content li {
+  display: block;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-content li a {
+  display: block;
+  padding: 11px 24px;
+  color: #d54c4c;
+  background: none;
+  text-decoration: none;
+  font-size: 1.07rem;
+  border-radius: 10px;
+  transition: background 0.23s, color 0.23s;
+}
+
+.dropdown-content li a:hover {
+  background: #ffd4db;
+  color: #b90038;
+  transition: background 0.21s, color 0.21s;
+  font-weight: bold;
+}   
+
+.tool-card {
+  background: #ffc7c7;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.10);
+  padding: 48px 30px 38px 30px;
+  max-width: 900px;
+  margin: 55px auto;
+  text-align: center;
+}
+
+.tool-card h2 {
+  font-size: 2.4rem;
+  color: #cc4b4b;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.tool-intro {
+  font-size: 1.02rem;
+  color: #7a3636;
+  margin-bottom: 26px;
+}
+
+
+.chart-wrapper {
+  overflow-x: auto;
+}
+
+.weight-chart {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff8f8;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0,0,0,0.04);
+}
+
+.weight-chart thead {
+  background: #f28888;
+  color: white;
+}
+
+.weight-chart th,
+.weight-chart td {
+  padding: 14px 12px;
+  font-size: 0.98rem;
+}
+
+.weight-chart th:first-child,
+.weight-chart td:first-child {
+  text-align: left;
+}
+
+.weight-chart th:not(:first-child),
+.weight-chart td:not(:first-child) {
+  text-align: center;
+}
+
+.weight-chart tbody tr:nth-child(even) {
+  background: #ffe3e3;
+}
+
+.weight-chart tbody tr:hover {
+  background: #ffd4db;
+}
+
+
+.tool-note {
+  margin-top: 22px;
+  font-size: 0.98rem;
+  color: #7a3636;
+}
+
+.chart-category {
+  margin: 26px 0 10px 0;
+  font-size: 1.3rem;
+  color: #cc4b4b;
+  text-align: left;
+}
+.chart-wrapper .weight-chart {
+  margin-bottom: 10px;
+}
